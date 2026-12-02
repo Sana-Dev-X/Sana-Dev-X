@@ -1,4 +1,4 @@
-# Olá, eu sou o Deiverson 👋
+# Olá!
 
 **Desenvolvedor Full Stack | Java, Spring Boot e Angular**  
 APIs REST, integrações entre sistemas, relatórios e modernização de aplicações.
